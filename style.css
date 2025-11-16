@@ -1,0 +1,108 @@
+:root{
+    background-color: #A9F5FF;
+    --dark-green-text: #00740F;
+    --light-blue-accent: #D1F9FD;
+}
+
+body{
+    background-color: var(--background-color);
+    font-family: 'inter', sans-serif;
+}
+
+h1 {
+  margin: 0 auto 1px auto;
+  color: #ffffff;
+}
+
+p {
+  margin: 0;
+}
+
+.app-container {
+  margin: -40px auto;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.app-counter-box{
+    color: var(--dark-green-text);
+    font-weight: 700;
+    font-size: 6rem;
+}
+
+.app-title {
+    font-family: 'Just Me Again Down Here', cursive;
+    font-size: 7rem;
+    font-weight: 400;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.btn-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-timer{
+    background-color: var(--light-blue-accent);
+    white-space: nowrap;
+    border: 2px solid #FFFFFF80; 
+    border-radius: 8px;         
+    outline: none;              
+    box-shadow: none;           
+    padding: 8px 30px;          
+    cursor: pointer;  
+    font-weight: 600;
+    color: var(--dark-green-text);
+}
+
+.app-circle {
+  position: relative;
+  margin: 0 auto;
+  width: 200px;
+  height: 200px;
+}
+
+.semi-circle.white {
+  border-color: #00A93E;
+  transform: rotate(90deg);
+}
+
+.semi-circle.green {
+  border-color: #ffffff;
+  transform: rotate(90deg);
+}
+
+.semi-circle {
+  position: absolute;
+  width: 100px;
+  height: 200px;
+  border: 6px solid;
+  box-sizing: border-box;
+}
+
+.top {
+  border-right: none;
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  left: 0;
+  top: 0;
+  transform-origin: right center;
+}
+
+.bottom {
+  border-left: none;
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 100px;
+  left: 100px;
+  top: 0;
+  transform-origin: left center;
+}
+
+.progress {
+  transition: transform linear;
+  /* transform: rotate(270deg); */
+}
