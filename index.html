@@ -12,16 +12,11 @@
   </head>
   <body>
 
-    <div class="app-container">
+  <div class="app-container">
       <h1 class="app-title">focus frog</h1>
-    </div>
 
     <!-- timer circle -->
     <div class="app-circle">
-      <div class="circle-shape">
-        <div class="semi-circle top white"></div>
-        <div class="semi-circle bottom green progress"></div>
-      </div>
 
       <!-- timer display numbers -->
       <div class="app-counter-box">
@@ -34,9 +29,27 @@
         <button class="btn-timer take-break">Take Break</button>
         <button class="btn-timer end-timer">End Timer</button>
       </div>
+
+
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill progress"></div>
+      </div>
     </div>
 
-</div>
+    <div class="frog-home">
+      <div class="water"></div>
+
+      <div class="frog-container">
+        <img class="lily-pad" src="static/main lilypad.svg" alt="Lily pad">
+        <img class="frog" src="static/sad frog.svg" alt="Frog">
+      </div>
+
+      <img class="fly" src="static/fly.svg" alt="Fly">
+    </div>
+
+  </div>
   </body>
+
+
    <script src="./app.js"></script>
 </html>

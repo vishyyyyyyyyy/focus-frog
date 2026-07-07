@@ -11,7 +11,16 @@ let myInterval;
 let state = true;
 let totalSeconds;
 let elapsedSeconds = 0;
+let flyInterval = null;
+let isPaused = false;
+let flyMoveInterval = null;
 
+
+
+if (state){
+  onclick
+
+}
 // MAIN TIMER FUNCTION
 const appTimer = () => {
   if (!state) {
@@ -27,6 +36,10 @@ const appTimer = () => {
 
   // Start the countdown
   myInterval = setInterval(updateSeconds, 1000);
+
+  flyInterval = setInterval(() => {
+  console.log("fly");
+}, 5000);
 };
 
 // TICK FUNCTION
@@ -54,43 +67,50 @@ const updateSeconds = () => {
 };
 
 //pause func
-let pauseIndex = 0;
 const pauseTimer = () => {
+  if (!isPaused) {
+    // ---- PAUSE ----
+    clearInterval(myInterval);
+    clearInterval(flyInterval);
 
-  if (pauseIndex % 2 === 0) {
-  clearInterval(myInterval); // stop ticking
-  breakBtn.textContent = "Resume Timer";  
-  state = true;              // allow restarting
+    breakBtn.textContent = "Resume Timer";
+    isPaused = true;
+  } else {
+    // ---- RESUME ----
+    myInterval = setInterval(updateSeconds, 1000);
+
+    flyInterval = setInterval(() => {
+      console.log("fly");
+    }, 5000);
+
+    breakBtn.textContent = "Take Break";
+    isPaused = false;
   }
-  else{
-   breakBtn.textContent = "Take Break"; 
-   myInterval = setInterval(updateSeconds, 1000);
-  }
-  
-pauseIndex = (pauseIndex + 1) % 2;
 };
+
 
 //end timer func
 const endTimer = () => {
   clearInterval(myInterval);
+  clearInterval(flyInterval); //stop fly log if timer ends
   state = true;
   resetProgress();
 };
 
-// PROGRESS UPDATE (ROTATE MAX 180°)
+//progress update func
 function updateProgress(elapsed, total) {
-  const rotation = (elapsed / total) * 180; // map elapsed → 0–180 degrees
+  const progress = Math.min((elapsed / total) * 100, 100);
   progressBars.forEach((bar) => {
-    bar.style.transform = `rotate(270deg) rotate(${rotation}deg)`;
-    bar.style.transition = "transform 1s linear"; // smooth each tick
+    bar.style.width = `${progress}%`;
+    bar.style.transition = "width 1s linear";
   });
 }
 
-// RESET GREEN ARC
+// reset prog bar
 function resetProgress() {
   progressBars.forEach((bar) => {
     bar.style.transition = "0s";
-    bar.style.transform = "rotate(90deg)";
+    bar.style.width = "0%";
   });
 
   session.textContent = originalSession;
@@ -102,3 +122,23 @@ startBtn.addEventListener("click", appTimer);
 breakBtn.addEventListener("click", pauseTimer);
 endTimerBtn.addEventListener("click", endTimer);
 
+
+
+//fly random move
+function moveFlySmoothly() {
+  const fly = document.querySelector(".fly");
+
+  const maxX = window.innerWidth - 100;
+  const maxY = window.innerHeight - 50;
+
+  // Smaller random “step” movement
+  const randomX = Math.random() * maxX;
+  const randomY = Math.random() * maxY;
+
+  // Slight rotation
+  const randomRotation = (Math.random() * 40) - 20;
+
+  fly.style.left = randomX + "px";
+  fly.style.top = randomY + "px";
+  fly.style.transform = `rotate(${randomRotation}deg)`;
+}

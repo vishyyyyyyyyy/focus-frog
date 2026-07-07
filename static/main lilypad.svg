@@ -1,0 +1,36 @@
+<svg width="549" height="157" viewBox="0 0 549 157" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_di_142_10)">
+<path d="M274.42 17.7709C423.769 17.7709 544.84 46.9329 544.84 82.9056C544.839 118.878 423.768 148.039 274.42 148.039C243.44 148.039 213.678 146.783 185.96 144.473C184.623 144.362 183.776 142.989 184.274 141.743L198.887 105.158C200.229 101.795 195.277 99.7471 191.812 102.232L140.596 138.962C140.18 139.261 139.657 139.387 139.15 139.316C58.3548 128.052 4.00073 107.008 4 82.9056C4 46.9329 125.071 17.7709 274.42 17.7709Z" fill="url(#paint0_radial_142_10)"/>
+</g>
+<g filter="url(#filter1_f_142_10)">
+<ellipse cx="265.5" cy="59.6" rx="205.5" ry="41.5" fill="black" fill-opacity="0.3"/>
+</g>
+<defs>
+<filter id="filter0_di_142_10" x="0" y="10.7709" width="549.84" height="145.269" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_142_10"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_142_10" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="3" operator="erode" in="SourceAlpha" result="effect2_innerShadow_142_10"/>
+<feOffset dx="5" dy="-7"/>
+<feGaussianBlur stdDeviation="5.2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_142_10"/>
+</filter>
+<filter id="filter1_f_142_10" x="41.9" y="-2.47955e-05" width="447.2" height="119.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="9.05" result="effect1_foregroundBlur_142_10"/>
+</filter>
+<radialGradient id="paint0_radial_142_10" cx="0" cy="0" r="1" gradientTransform="matrix(-265.878 4.80253 -1.56724 -64.0403 274.42 82.9051)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4CF762"/>
+<stop offset="1" stop-color="#26C83A"/>
+</radialGradient>
+</defs>
+</svg>
