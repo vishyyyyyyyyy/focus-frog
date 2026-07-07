@@ -81,6 +81,7 @@ p {
 
 
 .progress-track {
+  margin-top: 20px;
   position: relative;
   left: 50%;
   top: 0;
@@ -164,88 +165,74 @@ p {
 }
 
 
-@media (max-width: 320px) {
-  .app-title {
+@media (max-width: 430px) {
+  body {
     padding-top: 20px;
+  }
+
+  .app-container {
+    width: min(100%, 560px);
+    padding: 24px 20px 0;
+    box-sizing: border-box;
+  }
+
+  .app-title {
     left: 50%;
     transform: translateX(-50%);
-    font-size: 3rem;
+    top: 0;
+    font-size: 4.6rem;
+    margin-bottom: 8px;
+  }
+
+  .app-circle {
+    width: 100%;
+    height: auto;
+    top: 0;
   }
 
   .app-counter-box {
-    padding-top: 20px;
-    font-size: 2.5rem;
+    padding-top: 8px;
+    font-size: 4.9rem;
+    line-height: 1;
   }
 
   .btn-container {
-    flex-direction: row;
-    gap: 8px;
-  }
-  .btn-timer {
-    padding: 8px 16px;
-    font-size: 0.8rem;
-  }
-
-  .app-circle {
-    width: 200px;
-    height: 200px;
-  }
-
-  .progress-track {
-    width: 90%;
-    height: 18px;
-  }
-
-  .frog-container {
-    width: 200px;
-  }
-
-  .lily-pad {
-    width: 200px;
-    top:100px;
-  }
-
-  .frog {
-    width: 150px;
-    top:-30px;
-  }
-
-}
-@media (max-width: 768px) {
-  .app-title {
-    font-size: 5rem;
-  }
-
-  .app-counter-box {
-    font-size: 4rem;
+    padding-top: 18px;
+    gap: 14px;
+    flex-wrap: nowrap;
   }
 
   .btn-timer {
-    padding: 10px 20px;
-    font-size: 0.9rem;
-  }
-
-  .app-circle {
-    width: 300px;
-    height: 300px;
+    padding: 12px 18px;
+    font-size: 0.82rem;
+    flex: 1 1 0;
   }
 
   .progress-track {
-    width: 88%;
-    height: 22px;
+    margin-top: 22px;
+    width: 100%;
+    height: 16px;
+  }
+
+  .frog-home {
+    height: 38vh;
   }
 
   .frog-container {
-    width: 300px;
+    width: min(100%, 430px);
+    left: 50%;
+    transform: translateX(-50%);
+    top: -10px;
   }
 
   .lily-pad {
-    width: 300px;
-    top:150px;
+    width: 100%;
+    max-width: 380px;
+    top: 120px;
   }
 
   .frog {
-    width: 200px;
-    top:-50px;
+    width: min(70vw, 280px);
+    top: -95px;
   }
 }
